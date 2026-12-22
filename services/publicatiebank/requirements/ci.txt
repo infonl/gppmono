@@ -786,7 +786,7 @@ sphinxcontrib-qthelp==2.0.0
     # via sphinx
 sphinxcontrib-serializinghtml==2.0.0
     # via sphinx
-sqlparse==0.6.0
+sqlparse==0.6.1
     # via
     #   -c requirements/base.txt
     #   -r requirements/base.txt
